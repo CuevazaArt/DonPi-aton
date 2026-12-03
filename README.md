@@ -49,3 +49,7 @@ El modelo es «boar block anim» por [blam](https://sketchfab.com/Blam577895), [
 `v0.5.0` es este jabalí: coronilla a 1 m, oficio mexicano, curado que llena la hoja, flechas dentro del corte, dobleces `AFUERA` y `ADENTRO`, y tres puntos por triángulo.
 
 `v0.6.0` separa la guía interior. Es el mismo desdoble en espejo y solo con líneas, hoja por hoja, para imprimir el reverso solo donde hace falta.
+
+## Licencia
+
+El código y las plantillas propias de este repositorio se publican bajo licencia MIT (ver `LICENSE`). El modelo 3D original («boar block anim», de blam) sigue bajo CC BY 4.0; ver `docs/CREDITOS.md`.
