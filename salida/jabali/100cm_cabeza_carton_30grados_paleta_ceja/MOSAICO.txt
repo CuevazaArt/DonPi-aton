@@ -1,0 +1,210 @@
+Oficio mexicano, 216 x 340 mm, a escala real.
+Imprimir al 100 %, sin ajustar a la pagina.
+Cada hoja lleva la palabra JABALI100. Identifica este proyecto si las hojas se mezclan o se voltean.
+La hoja 1 trae el cuadrado de 100 mm centrado, la figura armada y las instrucciones.
+La figura armada no se corta. El interior del cuadrado tiene que medir 100 mm.
+Cada triangulo trae tres puntos. Una aguja en cada punto calza la plantilla del reverso.
+La hoja marcada como islas enteras trae una o varias islas completas.
+Cada una se corta por su contorno. Entre ellas hay 2 mm. Esa separacion no se pega.
+La hoja marcada como mosaico es un trozo de una isla que no cupo.
+La hoja marcada como mosaico compartido junta varios trozos para no dejar la hoja vacia.
+Solape de 15 mm: la franja repetida se hace coincidir con la hoja vecina.
+Esa franja se pega. No se corta.
+Se corta solo la linea continua de la pieza. La punteada se dobla.
+Cada esquina que se junta con otra hoja lleva una clave de cuatro signos, por ejemplo AA23.
+La misma clave esta en la esquina de la hoja vecina. AA23 se junta con AA23.
+Las esquinas del borde exterior, y las hojas de islas enteras, quedan sin clave.
+En el mosaico, la fila 1 es la de arriba.
+TL es la esquina superior izquierda, TR la superior derecha, BL la inferior izquierda y BR la inferior derecha.
+
+portada  cuadrado de 100 mm centrado, figura armada e instrucciones
+mosaico  04_pata_1_muslo isla 1  3/5 x 2/6   TL AC01  TR AC02  BL AC05  BR AC06
+mosaico  08_pata_3_canilla isla 1  2/3 x 1/3   TL AC62  TR AC63  BL AC66  BR AC67
+mosaico  08_pata_3_canilla isla 1  3/3 x 1/3   TL AC66  TR AC67  BL -  BR AC69
+mosaico  13_pata_4_muslo isla 1  2/4 x 2/4   TL AD15  TR AD16  BL AD19  BR AD20
+mosaico  13_pata_4_muslo isla 1  4/4 x 1/4   TL AD23  TR AD24  BL -  BR AD28
+mosaico compartido  15_pata_4_pie isla 1  2/2 x 1/2
+mosaico compartido  12_pata_2_pie isla 1  2/2 x 1/2
+mosaico compartido  14_pata_4_canilla isla 1  2/2 x 3/4
+mosaico compartido  13_pata_4_muslo isla 1  4/4 x 2/4
+mosaico compartido  14_pata_4_canilla isla 1  2/2 x 2/4
+mosaico compartido  01_cuerpo isla 1  3/7 x 5/6
+mosaico compartido  06_pata_1_pie isla 1  2/2 x 3/4
+mosaico compartido  13_pata_4_muslo isla 1  3/4 x 3/4
+mosaico compartido  01_cuerpo isla 1  2/7 x 4/6
+mosaico compartido  10_pata_2_muslo isla 1  1/4 x 2/4
+mosaico compartido  03_montura isla 1  4/4 x 4/6
+mosaico compartido  10_pata_2_muslo isla 1  3/4 x 2/4
+mosaico compartido  01_cuerpo isla 1  6/7 x 4/6
+mosaico compartido  13_pata_4_muslo isla 1  1/4 x 1/4
+mosaico compartido  03_montura isla 1  2/4 x 3/6
+mosaico compartido  07_pata_3_muslo isla 1  4/5 x 3/6
+mosaico compartido  01_cuerpo isla 3  2/2 x 1/2
+mosaico compartido  04_pata_1_muslo isla 1  4/5 x 2/6
+mosaico compartido  10_pata_2_muslo isla 1  4/4 x 1/4
+mosaico compartido  05_pata_1_canilla isla 1  3/3 x 1/3
+mosaico compartido  03_montura isla 1  3/4 x 4/6
+mosaico compartido  13_pata_4_muslo isla 1  3/4 x 2/4
+mosaico compartido  11_pata_2_canilla isla 1  2/2 x 3/4
+mosaico compartido  03_montura isla 1  3/4 x 3/6
+mosaico compartido  01_cuerpo isla 2  4/4 x 1/3 pag 3
+mosaico compartido  10_pata_2_muslo isla 1  2/4 x 2/4
+mosaico compartido  01_cuerpo isla 3  2/2 x 4/5 pag 3
+mosaico compartido  03_montura isla 1  1/4 x 5/6
+mosaico compartido  01_cuerpo isla 2  3/3 x 1/2 pag 2
+mosaico compartido  01_cuerpo isla 1  2/4 x 6/6 pag 3
+mosaico compartido  01_cuerpo isla 2  3/4 x 2/3 pag 3
+mosaico compartido  04_pata_1_muslo isla 1  2/5 x 3/6
+mosaico compartido  04_pata_1_muslo isla 1  3/5 x 3/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 2/9 pag 2
+mosaico compartido  11_pata_2_canilla isla 1  2/2 x 2/4
+mosaico compartido  05_pata_1_canilla isla 1  2/3 x 1/3
+mosaico compartido  01_cuerpo isla 2  1/1 x 1/3
+mosaico compartido  01_cuerpo isla 1  2/7 x 3/6
+mosaico compartido  07_pata_3_muslo isla 1  3/5 x 2/6 | 01_cuerpo isla 1  4/4 x 8/9 pag 2
+mosaico compartido  09_pata_3_pie isla 1  2/2 x 3/4
+mosaico compartido  02_cola isla 1  1/1 x 2/3 | 01_cuerpo isla 1  4/4 x 2/9 pag 2
+mosaico compartido  07_pata_3_muslo isla 1  3/5 x 3/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 4/9 pag 2
+mosaico compartido  07_pata_3_muslo isla 1  5/5 x 3/6
+mosaico compartido  01_cuerpo isla 3  2/3 x 1/2 pag 2
+mosaico compartido  01_cuerpo isla 2  4/4 x 2/3 pag 3
+mosaico compartido  01_cuerpo isla 4  2/2 x 1/2
+mosaico compartido  10_pata_2_muslo isla 1  3/4 x 3/4
+mosaico compartido  01_cuerpo isla 1  3/4 x 4/9 pag 2
+mosaico compartido  04_pata_1_muslo isla 1  4/5 x 3/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 5/9 pag 2 | 01_cuerpo isla 1  1/7 x 4/6
+mosaico compartido  01_cuerpo isla 1  4/4 x 1/6 pag 3
+mosaico compartido  01_cuerpo isla 1  6/7 x 3/6
+mosaico compartido  01_cuerpo isla 1  4/4 x 3/6 pag 3
+mosaico compartido  01_cuerpo isla 1  3/5 x 3/4 pag 4
+mosaico compartido  01_cuerpo isla 1  5/7 x 4/6
+mosaico compartido  02_cola isla 1  1/1 x 1/3 | 01_cuerpo isla 1  1/7 x 1/6
+mosaico compartido  09_pata_3_pie isla 1  2/2 x 1/4
+mosaico compartido  13_pata_4_muslo isla 1  2/4 x 3/4
+mosaico compartido  01_cuerpo isla 5  2/2 x 1/1
+mosaico compartido  04_pata_1_muslo isla 1  5/5 x 1/6
+mosaico compartido  12_pata_2_pie isla 1  2/2 x 2/2 | 07_pata_3_muslo isla 1  1/5 x 6/6 | 07_pata_3_muslo isla 1  2/5 x 6/6
+mosaico compartido  04_pata_1_muslo isla 1  3/5 x 1/6
+mosaico compartido  15_pata_4_pie isla 1  2/2 x 2/2
+mosaico compartido  01_cuerpo isla 1  2/4 x 6/9 pag 2 | 01_cuerpo isla 1  4/4 x 4/9 pag 2
+mosaico compartido  01_cuerpo isla 2  1/1 x 2/3
+mosaico compartido  01_cuerpo isla 4  2/2 x 2/2
+mosaico compartido  01_cuerpo isla 1  3/4 x 5/9 pag 2 | 01_cuerpo isla 1  4/4 x 6/9 pag 2
+mosaico compartido  13_pata_4_muslo isla 1  4/4 x 3/4 | 07_pata_3_muslo isla 1  1/5 x 2/6
+mosaico compartido  10_pata_2_muslo isla 1  2/4 x 3/4 | 01_cuerpo isla 1  1/7 x 3/6
+mosaico compartido  01_cuerpo isla 3  2/2 x 2/5 pag 3
+mosaico compartido  08_pata_3_canilla isla 1  2/3 x 2/3
+mosaico compartido  07_pata_3_muslo isla 1  3/5 x 1/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 3/9 pag 2 | 01_cuerpo isla 1  3/4 x 2/9 pag 2
+mosaico compartido  01_cuerpo isla 1  3/4 x 4/6 pag 3
+mosaico compartido  08_pata_3_canilla isla 1  3/3 x 2/3
+mosaico compartido  01_cuerpo isla 2  4/4 x 3/3 pag 3
+mosaico compartido  01_cuerpo isla 1  4/7 x 4/6
+mosaico compartido  07_pata_3_muslo isla 1  2/5 x 2/6
+mosaico compartido  07_pata_3_muslo isla 1  2/5 x 3/6
+mosaico compartido  14_pata_4_canilla isla 1  2/2 x 1/4 | 14_pata_4_canilla isla 1  1/2 x 1/4 | 01_cuerpo isla 2  3/4 x 3/3 pag 3
+mosaico compartido  01_cuerpo isla 1  2/4 x 7/9 pag 2
+mosaico compartido  06_pata_1_pie isla 1  2/2 x 2/4 | 01_cuerpo isla 1  1/4 x 1/9 pag 2 | 01_cuerpo isla 3  1/2 x 4/5 pag 3
+mosaico compartido  01_cuerpo isla 1  2/5 x 3/4 pag 4
+mosaico compartido  01_cuerpo isla 3  2/3 x 2/2 pag 2
+mosaico compartido  01_cuerpo isla 1  3/7 x 4/6
+mosaico compartido  06_pata_1_pie isla 1  2/2 x 1/4
+mosaico compartido  10_pata_2_muslo isla 1  2/4 x 1/4
+mosaico compartido  03_montura isla 1  2/4 x 4/6
+mosaico compartido  10_pata_2_muslo isla 1  1/4 x 3/4
+mosaico compartido  01_cuerpo isla 2  2/4 x 2/3 pag 3
+mosaico compartido  10_pata_2_muslo isla 1  1/4 x 1/4 | 11_pata_2_canilla isla 1  1/2 x 2/4
+mosaico compartido  01_cuerpo isla 2  2/3 x 2/2 pag 2 | 01_cuerpo isla 1  1/4 x 7/9 pag 2
+mosaico compartido  15_pata_4_pie isla 1  1/2 x 1/2 | 01_cuerpo isla 1  2/4 x 1/6 pag 3
+mosaico compartido  13_pata_4_muslo isla 1  3/4 x 1/4
+mosaico compartido  09_pata_3_pie isla 1  2/2 x 2/4
+mosaico compartido  12_pata_2_pie isla 1  1/2 x 1/2 | 01_cuerpo isla 5  1/2 x 1/1
+mosaico compartido  01_cuerpo isla 1  6/7 x 2/6
+mosaico compartido  01_cuerpo isla 3  3/3 x 2/2 pag 2
+mosaico compartido  01_cuerpo isla 3  1/2 x 3/5 pag 3 | 09_pata_3_pie isla 1  1/2 x 3/4
+mosaico compartido  01_cuerpo isla 1  1/4 x 3/6 pag 3 | 01_cuerpo isla 1  4/5 x 4/4 pag 4 | 03_montura isla 1  2/4 x 6/6
+mosaico compartido  07_pata_3_muslo isla 1  2/5 x 1/6 | 04_pata_1_muslo isla 1  1/5 x 4/6
+mosaico compartido  05_pata_1_canilla isla 1  2/3 x 2/3
+mosaico compartido  01_cuerpo isla 1  4/4 x 6/6 pag 3
+mosaico compartido  01_cuerpo isla 1  3/4 x 6/9 pag 2
+mosaico compartido  01_cuerpo isla 1  3/5 x 4/4 pag 4
+mosaico compartido  01_cuerpo isla 1  2/5 x 4/4 pag 4
+mosaico compartido  01_cuerpo isla 1  1/4 x 5/9 pag 2 | 01_cuerpo isla 1  2/7 x 1/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 4/6 pag 3
+mosaico compartido  01_cuerpo isla 1  1/4 x 1/6 pag 3
+mosaico compartido  03_montura isla 1  1/4 x 4/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 2/6 pag 3 | 01_cuerpo isla 1  1/5 x 3/4 pag 4
+mosaico compartido  01_cuerpo isla 1  7/7 x 3/6
+mosaico compartido  01_cuerpo isla 3  2/2 x 2/2 | 01_cuerpo isla 1  1/4 x 4/6 pag 3
+mosaico compartido  01_cuerpo isla 1  1/4 x 6/6 pag 3
+mosaico compartido  15_pata_4_pie isla 1  1/2 x 2/2
+mosaico compartido  03_montura isla 1  2/4 x 2/6 | 07_pata_3_muslo isla 1  1/5 x 5/6
+mosaico compartido  01_cuerpo isla 1  3/4 x 6/6 pag 3 | 07_pata_3_muslo isla 1  4/5 x 1/6
+mosaico compartido  01_cuerpo isla 2  1/4 x 3/3 pag 3
+mosaico compartido  04_pata_1_muslo isla 1  5/5 x 4/6 | 01_cuerpo isla 1  1/7 x 2/6
+mosaico compartido  10_pata_2_muslo isla 1  4/4 x 2/4 | 07_pata_3_muslo isla 1  2/5 x 5/6
+mosaico compartido  12_pata_2_pie isla 1  1/2 x 2/2
+mosaico compartido  01_cuerpo isla 1  4/7 x 5/6 | 01_cuerpo isla 1  4/5 x 3/4 pag 4 | 13_pata_4_muslo isla 1  1/4 x 3/4
+mosaico compartido  01_cuerpo isla 1  4/4 x 2/6 pag 3
+mosaico compartido  03_montura isla 1  2/4 x 5/6
+mosaico compartido  13_pata_4_muslo isla 1  1/4 x 2/4 | 07_pata_3_muslo isla 1  4/5 x 2/6
+mosaico compartido  01_cuerpo isla 3  2/2 x 5/5 pag 3 | 11_pata_2_canilla isla 1  1/2 x 1/4
+mosaico compartido  01_cuerpo isla 1  3/7 x 6/6 | 01_cuerpo isla 1  2/5 x 1/4 pag 4
+mosaico compartido  05_pata_1_canilla isla 1  3/3 x 3/3 | 01_cuerpo isla 2  3/4 x 1/3 pag 3
+mosaico compartido  01_cuerpo isla 2  2/3 x 1/2 pag 2 | 06_pata_1_pie isla 1  2/2 x 4/4
+mosaico compartido  11_pata_2_canilla isla 1  2/2 x 1/4 | 01_cuerpo isla 3  2/2 x 3/5 pag 3
+mosaico compartido  01_cuerpo isla 1  2/4 x 3/6 pag 3 | 01_cuerpo isla 1  6/7 x 5/6
+mosaico compartido  01_cuerpo isla 1  7/7 x 1/6 | 01_cuerpo isla 1  5/7 x 3/6
+mosaico compartido  01_cuerpo isla 4  1/1 x 1/3 pag 2 | 06_pata_1_pie isla 1  1/2 x 2/4
+mosaico compartido  01_cuerpo isla 1  1/4 x 9/9 pag 2 | 01_cuerpo isla 1  2/7 x 6/6 | 04_pata_1_muslo isla 1  4/5 x 4/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 1/9 pag 2 | 01_cuerpo isla 1  1/4 x 8/9 pag 2
+mosaico compartido  01_cuerpo isla 1  5/5 x 4/4 pag 4 | 05_pata_1_canilla isla 1  1/3 x 2/3
+mosaico compartido  04_pata_1_muslo isla 1  5/5 x 3/6
+mosaico compartido  13_pata_4_muslo isla 1  4/4 x 4/4
+mosaico compartido  10_pata_2_muslo isla 1  1/4 x 4/4
+mosaico compartido  07_pata_3_muslo isla 1  2/5 x 4/6 | 09_pata_3_pie isla 1  1/2 x 2/4
+mosaico compartido  13_pata_4_muslo isla 1  2/4 x 1/4 | 01_cuerpo isla 1  5/7 x 5/6
+mosaico compartido  01_cuerpo isla 3  1/2 x 1/2 | 05_pata_1_canilla isla 1  1/3 x 1/3
+mosaico compartido  04_pata_1_muslo isla 1  5/5 x 5/6 | 09_pata_3_pie isla 1  1/2 x 1/4
+mosaico compartido  01_cuerpo isla 3  2/2 x 1/5 pag 3 | 14_pata_4_canilla isla 1  1/2 x 3/4
+mosaico compartido  01_cuerpo isla 4  1/2 x 1/2 | 06_pata_1_pie isla 1  1/2 x 3/4
+mosaico compartido  01_cuerpo isla 1  7/7 x 4/6 | 10_pata_2_muslo isla 1  4/4 x 3/4
+mosaico compartido  07_pata_3_muslo isla 1  1/5 x 1/6 | 14_pata_4_canilla isla 1  1/2 x 2/4
+mosaico compartido  14_pata_4_canilla isla 1  2/2 x 4/4 | 02_cola isla 1  1/1 x 3/3
+mosaico compartido  01_cuerpo isla 1  2/4 x 5/6 pag 3 | 01_cuerpo isla 4  1/1 x 2/3 pag 2
+mosaico compartido  04_pata_1_muslo isla 1  4/5 x 1/6 | 01_cuerpo isla 2  1/1 x 3/3
+mosaico compartido  01_cuerpo isla 1  5/5 x 3/4 pag 4
+mosaico compartido  01_cuerpo isla 1  1/4 x 2/6 pag 3 | 01_cuerpo isla 1  7/7 x 2/6
+mosaico compartido  01_cuerpo isla 4  1/2 x 2/2 | 05_pata_1_canilla isla 1  3/3 x 2/3
+mosaico compartido  01_cuerpo isla 1  4/4 x 4/6 pag 3 | 08_pata_3_canilla isla 1  2/3 x 3/3
+mosaico compartido  01_cuerpo isla 1  3/5 x 1/4 pag 4 | 01_cuerpo isla 3  1/3 x 1/2 pag 2
+mosaico compartido  03_montura isla 1  2/4 x 1/6 | 01_cuerpo isla 1  1/4 x 2/9 pag 2
+mosaico compartido  01_cuerpo isla 2  2/4 x 3/3 pag 3 | 09_pata_3_pie isla 1  2/2 x 4/4
+mosaico compartido  01_cuerpo isla 1  1/4 x 4/9 pag 2
+mosaico compartido  01_cuerpo isla 1  2/4 x 8/9 pag 2 | 01_cuerpo isla 1  5/7 x 2/6
+mosaico compartido  13_pata_4_muslo isla 1  2/4 x 4/4
+mosaico compartido  01_cuerpo isla 1  2/7 x 5/6 | 03_montura isla 1  3/4 x 2/6
+mosaico compartido  03_montura isla 1  3/4 x 1/6 | 08_pata_3_canilla isla 1  1/3 x 1/3
+mosaico compartido  07_pata_3_muslo isla 1  5/5 x 4/6 | 03_montura isla 1  3/4 x 5/6
+mosaico compartido  01_cuerpo isla 1  3/4 x 5/6 pag 3
+mosaico compartido  10_pata_2_muslo isla 1  3/4 x 4/4
+mosaico compartido  03_montura isla 1  4/4 x 5/6 | 03_montura isla 1  1/4 x 6/6
+mosaico compartido  10_pata_2_muslo isla 1  3/4 x 1/4 | 04_pata_1_muslo isla 1  1/5 x 3/6
+mosaico compartido  01_cuerpo isla 1  3/5 x 2/4 pag 4 | 07_pata_3_muslo isla 1  1/5 x 3/6
+mosaico compartido  04_pata_1_muslo isla 1  2/5 x 4/6 | 03_montura isla 1  4/4 x 3/6
+mosaico compartido  01_cuerpo isla 1  3/4 x 3/6 pag 3 | 07_pata_3_muslo isla 1  4/5 x 4/6
+mosaico compartido  01_cuerpo isla 2  3/3 x 2/2 pag 2
+mosaico compartido  01_cuerpo isla 3  1/2 x 2/2 | 04_pata_1_muslo isla 1  5/5 x 2/6
+mosaico compartido  01_cuerpo isla 1  2/4 x 9/9 pag 2 | 01_cuerpo isla 1  1/5 x 4/4 pag 4
+mosaico compartido  01_cuerpo isla 1  2/5 x 2/4 pag 4 | 01_cuerpo isla 1  4/7 x 6/6
+mosaico compartido  01_cuerpo isla 1  3/4 x 3/9 pag 2 | 08_pata_3_canilla isla 1  1/3 x 3/3 | 06_pata_1_pie isla 1  1/2 x 4/4
+mosaico compartido  01_cuerpo isla 1  3/4 x 7/9 pag 2 | 01_cuerpo isla 3  1/3 x 2/2 pag 2
+mosaico compartido  01_cuerpo isla 2  2/4 x 1/3 pag 3 | 01_cuerpo isla 1  1/4 x 6/9 pag 2
+mosaico compartido  01_cuerpo isla 1  1/5 x 1/4 pag 4 | 11_pata_2_canilla isla 1  1/2 x 3/4
+mosaico compartido  01_cuerpo isla 2  1/4 x 1/3 pag 3 | 07_pata_3_muslo isla 1  1/5 x 4/6
+mosaico compartido  01_cuerpo isla 3  3/3 x 1/2 pag 2 | 01_cuerpo isla 1  2/7 x 2/6
+mosaico compartido  01_cuerpo isla 3  1/2 x 2/5 pag 3 | 01_cuerpo isla 1  3/4 x 2/6 pag 3 | 01_cuerpo isla 2  1/3 x 1/2 pag 2
+mosaico compartido  01_cuerpo isla 1  4/4 x 5/6 pag 3 | 10_pata_2_muslo isla 1  2/4 x 4/4 | 01_cuerpo isla 1  5/7 x 1/6 | 13_pata_4_muslo isla 1  3/4 x 4/4
+mosaico compartido  14_pata_4_canilla isla 1  1/2 x 4/4 | 01_cuerpo isla 2  1/3 x 2/2 pag 2
+mosaico compartido  11_pata_2_canilla isla 1  2/2 x 4/4
