@@ -1,8 +1,10 @@
 """Acomoda las islas en doble carta, a escala real.
 
 La isla que cabe en el área útil se imprime entera y puede compartir hoja.
-La que no cabe se parte en mosaico, con solape. El borde de esa hoja no es
-un corte: el solape se alinea con la hoja vecina.
+La que no cabe se parte en mosaico, con solape. El dibujo de ese mosaico
+sigue hasta el borde de la hoja: el margen de 10 mm ya no queda en blanco.
+La impresora no entinta los últimos 3 mm. Esa orilla se recorta por la línea
+discontinua de 4 mm, a lo largo de cada lado que empalma, antes de pegar.
 
 Uso:
   py -3 scripts/mosaico_doble.py --origen salida/jabali/40cm_carton_30grados_paleta_ceja
@@ -25,6 +27,7 @@ MARGEN_MM = 10.0
 SOLAPE_MM = 15.0
 FRANJA_MM = 6.0
 SEPARACION_MM = 2.0
+ORILLA_MM = 4.0
 PT = 72 / 25.4
 
 TOKEN = re.compile(
@@ -163,25 +166,50 @@ def referencia_de(origen):
     return archivo if archivo.exists() else None
 
 
-def marcas(ancho, alto, margen, texto, esquinas=None, proyecto=""):
+def marcas(ancho, alto, margen, texto, esquinas=None, proyecto="", dentro=0.0):
     x0, y0 = margen, margen + mm(FRANJA_MM)
     x1, y1 = ancho - margen, alto - margen
     t = mm(6)
     esquinas = esquinas or {}
-    lineas = [
+    cruces = [
         f"{x0:.2f} {y0:.2f} m {x0+t:.2f} {y0:.2f} l {x0:.2f} {y0:.2f} m {x0:.2f} {y0+t:.2f} l S",
         f"{x1:.2f} {y0:.2f} m {x1-t:.2f} {y0:.2f} l {x1:.2f} {y0:.2f} m {x1:.2f} {y0+t:.2f} l S",
         f"{x0:.2f} {y1:.2f} m {x0+t:.2f} {y1:.2f} l {x0:.2f} {y1:.2f} m {x0:.2f} {y1-t:.2f} l S",
         f"{x1:.2f} {y1:.2f} m {x1-t:.2f} {y1:.2f} l {x1:.2f} {y1:.2f} m {x1:.2f} {y1-t:.2f} l S",
-        f"BT /F1 8 Tf {margen + mm(2):.2f} {margen:.2f} Td ({pdf_texto(texto)}) Tj ET",
     ]
-    if proyecto:
-        tamano = 14
-        ancho_texto = len(proyecto) * tamano * 0.62
-        x_palabra = max(margen, ancho - margen - ancho_texto)
+    lineas = list(cruces)
+    if dentro:
+        x_texto = x0 + dentro + mm(3)
+        y_texto = y0 + dentro + mm(3)
+        ancho_rotulo = max(mm(12), len(texto) * 8 * 0.52)
         lineas.append(
-            f"BT /F2 {tamano} Tf {x_palabra:.2f} {margen:.2f} Td ({pdf_texto(proyecto)}) Tj ET"
+            f"1 1 1 rg {x_texto - mm(1):.2f} {y_texto - mm(0.8):.2f} {ancho_rotulo + mm(2):.2f} {mm(4):.2f} re f"
         )
+        lineas.append(
+            f"0 0 0 rg BT /F1 8 Tf {x_texto:.2f} {y_texto:.2f} Td ({pdf_texto(texto)}) Tj ET"
+        )
+        if proyecto:
+            tamano = 11
+            ancho_texto = len(proyecto) * tamano * 0.62
+            x_palabra = x1 - dentro - mm(3) - ancho_texto
+            y_palabra = y_texto
+            lineas.append(
+                f"1 1 1 rg {x_palabra - mm(1):.2f} {y_palabra - mm(0.8):.2f} {ancho_texto + mm(2):.2f} {mm(4.4):.2f} re f"
+            )
+            lineas.append(
+                f"0 0 0 rg BT /F2 {tamano} Tf {x_palabra:.2f} {y_palabra:.2f} Td ({pdf_texto(proyecto)}) Tj ET"
+            )
+    else:
+        lineas.append(
+            f"BT /F1 8 Tf {margen + mm(2):.2f} {margen:.2f} Td ({pdf_texto(texto)}) Tj ET"
+        )
+        if proyecto:
+            tamano = 14
+            ancho_texto = len(proyecto) * tamano * 0.62
+            x_palabra = max(margen, ancho - margen - ancho_texto)
+            lineas.append(
+                f"BT /F2 {tamano} Tf {x_palabra:.2f} {margen:.2f} Td ({pdf_texto(proyecto)}) Tj ET"
+            )
     anclas = {
         "bl": (x0 + mm(7), y0 + mm(1.2), 1, 1),
         "br": (x1 - mm(7), y0 + mm(1.2), -1, 1),
@@ -199,7 +227,10 @@ def marcas(ancho, alto, margen, texto, esquinas=None, proyecto=""):
         lineas.append(
             f"0 0 0 rg BT /F1 10 Tf {x + mm(1.1):.2f} {y + mm(1.3):.2f} Td ({pdf_texto(codigo)}) Tj ET"
         )
-    contenido = ("q 0.6 w 0 0 0 RG 0 0 0 rg\n" + "\n".join(lineas) + "\nQ").encode()
+    halo = ""
+    if dentro:
+        halo = "q 2.4 w 1 1 1 RG\n" + "\n".join(cruces) + "\nQ\n"
+    contenido = (halo + "q 0.6 w 0 0 0 RG 0 0 0 rg\n" + "\n".join(lineas) + "\nQ").encode()
     flujo = DecodedStreamObject()
     flujo.set_data(contenido)
     pagina = PageObject.create_blank_page(width=ancho, height=alto)
@@ -218,6 +249,32 @@ def marcas(ancho, alto, margen, texto, esquinas=None, proyecto=""):
     fuentes[NameObject("/F2")] = negrita
     recursos[NameObject("/Font")] = fuentes
     pagina[NameObject("/Resources")] = recursos
+    return pagina
+
+
+def guias_orilla(ancho, alto, lados):
+    """Linea discontinua a 4 mm, a lo largo del lado que empalma otra hoja."""
+    if not lados:
+        return None
+    d = mm(ORILLA_MM)
+    holgura = mm(8)
+    trazos = []
+    if "izq" in lados:
+        trazos.append(f"{d:.2f} {holgura:.2f} m {d:.2f} {alto - holgura:.2f} l S")
+    if "der" in lados:
+        trazos.append(f"{ancho - d:.2f} {holgura:.2f} m {ancho - d:.2f} {alto - holgura:.2f} l S")
+    if "aba" in lados:
+        trazos.append(f"{holgura:.2f} {d:.2f} m {ancho - holgura:.2f} {d:.2f} l S")
+    if "arr" in lados:
+        trazos.append(f"{holgura:.2f} {alto - d:.2f} m {ancho - holgura:.2f} {alto - d:.2f} l S")
+    contenido = (
+        "q 2.2 w 1 1 1 RG [7 4] 0 d\n" + "\n".join(trazos) + "\nQ\n"
+        "q 0.7 w 0 0 0 RG [7 4] 0 d\n" + "\n".join(trazos) + "\nQ\n"
+    ).encode()
+    flujo = DecodedStreamObject()
+    flujo.set_data(contenido)
+    pagina = PageObject.create_blank_page(width=ancho, height=alto)
+    pagina[NameObject("/Contents")] = flujo
     return pagina
 
 
@@ -502,6 +559,7 @@ def mosaico(origen, destino):
     cajones = empaquetar(enteras, ventana_x, ventana_y, mm(SEPARACION_MM))
     franja = mm(FRANJA_MM)
     visible = (margen, margen + franja, margen + ventana_x, margen + franja + ventana_y)
+    sangrado = (0.0, 0.0, hoja_x, hoja_y)
 
     piezas = []
     for isla in grandes:
@@ -592,9 +650,23 @@ def mosaico(origen, destino):
             dest_x,
             dest_y,
             pieza["gira"],
-            visible,
+            sangrado,
         )
-        nueva.merge_page(marcas(hoja_x, hoja_y, margen, pieza["texto"], pieza["esquinas"], proyecto))
+        lados = set()
+        if pieza["columna"] > 0:
+            lados.add("izq")
+        if pieza["columna"] + 1 < pieza["columnas"]:
+            lados.add("der")
+        if pieza["fila_visual"] > 0:
+            lados.add("arr")
+        if pieza["fila_visual"] + 1 < pieza["filas"]:
+            lados.add("aba")
+        guia = guias_orilla(hoja_x, hoja_y, lados)
+        if guia is not None:
+            nueva.merge_page(guia)
+        nueva.merge_page(
+            marcas(hoja_x, hoja_y, margen, pieza["texto"], pieza["esquinas"], proyecto, dentro=solape)
+        )
         escritor.add_page(nueva)
         marcas_txt = "  ".join(
             f"{nombre.upper()} {pieza['esquinas'][nombre] or '-'}"
@@ -624,6 +696,9 @@ def mosaico(origen, destino):
                 "La hoja marcada como mosaico es un trozo de una isla que no cupo.",
                 f"Solape de {SOLAPE_MM:.0f} mm: la franja repetida se hace coincidir con la hoja vecina.",
                 "Esa franja se pega. No se corta.",
+                "En el mosaico el dibujo llega hasta el borde de la hoja. El margen de 10 mm ya no queda en blanco.",
+                "La impresora no entinta los ultimos 3 mm. En cada lado que empalma hay una linea discontinua a 4 mm del borde.",
+                "Recorta toda esa orilla por la linea antes de pegar. La clave y la marca de esquina quedan mas adentro y no se cortan.",
                 "Se corta solo la linea continua de la pieza. La punteada se dobla.",
                 "Cada esquina que se junta con otra hoja lleva una clave de cuatro signos, por ejemplo AA23.",
                 "La misma clave esta en la esquina de la hoja vecina. AA23 se junta con AA23.",
