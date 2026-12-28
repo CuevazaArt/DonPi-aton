@@ -1,3 +1,4 @@
+import os
 """Escala el dodo a 1 m de alto y desdobla cada pieza en hojas carta.
 
 Uso:
@@ -14,7 +15,7 @@ import bpy
 from mathutils import Matrix, Vector
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = Path(r"C:\Users\lexar\Downloads\dodo3d\dodo_block_anim.glb")
+SRC = Path(os.environ.get("DODO_GLB_PATH", "dodo_block_anim.glb"))
 ADDON = Path(__file__).resolve().parent / "io_export_paper_model.py"
 OUT = ROOT / "salida" / "dodo" / "carta"
 MODELOS = ROOT / "modelos" / "dodo"
